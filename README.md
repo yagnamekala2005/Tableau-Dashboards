@@ -44,10 +44,6 @@ The dashboard helps answer questions such as:
 
 ---
 
-## 📷 Dashboard Preview
-
-> Add screenshots inside the `images/` folder.
-
 
 ## 🎯 Key Skills Demonstrated
 
